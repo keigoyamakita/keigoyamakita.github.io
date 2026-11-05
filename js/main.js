@@ -82,6 +82,7 @@ function typeIcon(type) {
   if (!type) return '';
   let icons = '';
   if (type.includes('Journal') || type.includes('論文')) icons += '📄';
+  if (type.includes('Preprint')) icons += '📝';
   if (type.includes('ポスター')) icons += '🖼️';
   if (type.includes('口頭')) icons += '🎤';
   return icons ? `${icons} ` : '';
