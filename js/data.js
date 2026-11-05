@@ -5,6 +5,15 @@ const PORTFOLIO_DATA = {
   // ===========================
   papers: [
     {
+      year: '2026',
+      type: 'Preprint',
+      title: 'Integrated RNA-seq and ATAC-seq profiling for assessing chemically induced inflammatory responses in human TK6 cells',
+      authors: '<span class="me">Keigo YAMAKITA</span>, Manabu Yasui, Masamitsu Honma, Kei-ichi Sugiyama, 他',
+      venue: 'Research Square, 2026（プレプリント・査読前）',
+      tags: ['RNA-seq', 'ATAC-seq', '炎症応答'],
+      link: 'https://doi.org/10.21203/rs.3.rs-11215949/v1',
+    },
+    {
       year: '2025',
       type: 'Journal Article',
       title: 'Dual-directional epi-genotoxicity assay for assessing chemically induced epigenetic effects utilizing the housekeeping TK gene',
