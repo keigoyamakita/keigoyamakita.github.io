@@ -29,6 +29,24 @@ const PORTFOLIO_DATA = {
   // ===========================
   presentations: [
     {
+      year: '2026年11月14日',
+      type: 'ポスター',
+      title: 'ATAC-seqを用いたクロマチン構造解析による非遺伝毒性影響評価法の確立',
+      authors: '<span class="me">山北 啓吾</span>、他7名',
+      venue: '日本環境変異原ゲノム学会第55回大会（東京）',
+      tags: ['ATAC-seq', 'クロマチン構造', '非遺伝毒性'],
+      link: 'https://www.jems2026.jp/index.html',
+    },
+    {
+      year: '2026年11月14日',
+      type: 'ポスター',
+      title: '化学物質を起因とした炎症の解消におけるDNA脱メチル化酵素TETの役割の解明',
+      authors: '黒木 志龍、<span class="me">山北 啓吾</span>、他2名',
+      venue: '日本環境変異原ゲノム学会第55回大会（東京）',
+      tags: ['TET', '炎症応答', 'DNAメチル化'],
+      link: 'https://www.jems2026.jp/index.html',
+    },
+    {
       year: '2026年10月12日',
       type: 'ポスター · 口頭（英語）',
       title: 'Establishment of a Chromatin Dynamics-Based Assessment Framework for Non-Genotoxic Carcinogens',
