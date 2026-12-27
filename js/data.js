@@ -6,10 +6,10 @@ const PORTFOLIO_DATA = {
   papers: [
     {
       year: '2026',
-      type: 'Preprint',
+      type: 'Journal Article · In press',
       title: 'Integrated RNA-seq and ATAC-seq profiling for assessing chemically induced inflammatory responses in human TK6 cells',
       authors: '<span class="me">Keigo YAMAKITA</span>, Manabu Yasui, Masamitsu Honma, Kei-ichi Sugiyama, 他',
-      venue: 'Research Square, 2026（プレプリント・査読前）',
+      venue: '<i>Genes and Environment</i>（2026年12月受理・掲載準備中）※リンク先はプレプリント版（Research Square）',
       tags: ['RNA-seq', 'ATAC-seq', '炎症応答'],
       link: 'https://doi.org/10.21203/rs.3.rs-11215949/v1',
     },
@@ -28,6 +28,15 @@ const PORTFOLIO_DATA = {
   // 学会発表（時系列・新しい順）
   // ===========================
   presentations: [
+    {
+      year: '2026年12月4日',
+      type: 'ポスター · 口頭',
+      title: 'クロマチン構造動態に着目した非遺伝毒性発がん物質の評価法の確立',
+      authors: '<span class="me">山北 啓吾</span>、他7名',
+      venue: '第49回日本分子生物学会年会（BMB2026、横浜）',
+      tags: ['ATAC-seq', 'RNA-seq', '非遺伝毒性'],
+      link: 'https://www.aeplan.co.jp/bmb2026/',
+    },
     {
       year: '2026年11月14日',
       type: 'ポスター',
